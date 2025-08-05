@@ -1,0 +1,13 @@
+streamlit
+requests
+fastapi
+uvicorn
+langchain
+chromadb
+azure-ai-textanalytics
+azure-core
+python-multipart
+langchain-chroma
+python-dotenv
+langchain-community
+langchain-openai
